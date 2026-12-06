@@ -28,6 +28,8 @@ STEP-4: Create two concentric circles (Ø30 mm and Ø20 mm) on the end face and 
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+
+
 <img width="1015" height="717" alt="Screenshot 2026-12-06 120816" src="https://github.com/user-attachments/assets/e9be75fe-206c-4b70-9e3a-2f4718de09fe" />
 
 ## RESULT: 
